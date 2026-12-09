@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" role="img" aria-label="Animated pixel robotics research laboratory">
+<defs>
+ <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#1c2739"/><stop offset="1" stop-color="#111b2b"/></linearGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#10253e"/><stop offset="1" stop-color="#1d3950"/></linearGradient>
+ <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" stroke="#29453f" stroke-width="1" fill="none"/></pattern>
+ <pattern id="floor" width="120" height="23" patternUnits="userSpaceOnUse"><rect width="120" height="23" fill="#352b28"/><path d="M0 22H120M60 0V22" stroke="#493731" stroke-width="2"/></pattern>
+ <clipPath id="screen"><rect x="347" y="195" width="267" height="107"/></clipPath>
+ <clipPath id="outer"><rect width="960" height="470" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#outer)">
+<rect width="960" height="470" fill="#0e1520"/>
+<rect x="0" y="38" width="960" height="373" fill="url(#wall)"/>
+<g shape-rendering="crispEdges">
+<rect x="0" y="411" width="960" height="59" fill="url(#floor)"/>
+<rect x="0" y="406" width="960" height="7" fill="#7b5641"/>
+<path d="M0 40H960M0 164H960M0 286H960" stroke="#253248" opacity=".55" stroke-width="2"/>
+<!-- night window -->
+<rect x="38" y="109" width="233" height="177" fill="#0c1421"/>
+<rect x="47" y="118" width="215" height="159" fill="url(#glass)"/>
+<path d="M52 255V226H70V244H87V210H108V236H126V248H145V219H167V241H182V201H198V234H225V218H245V277H52Z" fill="#101e30"/>
+<path d="M55 268H257" stroke="#2e5960" stroke-width="3"/>
+<path d="M222 133H243V139H234V153H220V148H215V137H222Z" fill="#f7e7b6"/>
+<g fill="#a7d6ef"><rect x="64" y="138" width="3" height="3"/><rect x="90" y="156" width="3" height="3"/><rect x="119" y="131" width="3" height="3"/><rect x="160" y="151" width="3" height="3"/><rect x="191" y="125" width="3" height="3"/><rect x="76" y="190" width="3" height="3"/><rect x="135" y="184" width="3" height="3"/><rect x="248" y="183" width="3" height="3"/></g>
+<path d="M153 118V278M47 196H262" stroke="#101a28" stroke-width="7"/>
+<rect x="29" y="281" width="251" height="9" fill="#8a6045"/>
+<!-- sign -->
+<rect x="297" y="62" width="366" height="68" fill="#101725"/><rect x="302" y="67" width="356" height="58" fill="#d5bb86"/><rect x="307" y="72" width="346" height="48" fill="#f1e2bb"/>
+<!-- desk -->
+<rect x="293" y="325" width="401" height="16" fill="#9a6947"/><rect x="293" y="341" width="401" height="9" fill="#6e4a36"/>
+<rect x="310" y="350" width="13" height="56" fill="#80553b"/><rect x="667" y="350" width="13" height="56" fill="#80553b"/>
+<!-- monitor -->
+<rect x="335" y="182" width="291" height="133" fill="#526074"/><rect x="342" y="189" width="277" height="119" fill="#0a1720"/><rect x="347" y="195" width="267" height="107" fill="#101f26"/>
+<rect x="347" y="195" width="267" height="107" fill="url(#grid)" opacity=".5"/>
+<rect x="466" y="315" width="29" height="9" fill="#556579"/><rect x="440" y="323" width="82" height="4" fill="#647488"/>
+<rect x="603" y="309" width="8" height="3" fill="#62e6a1"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></rect>
+<!-- lamp -->
+<rect x="310" y="226" width="9" height="97" fill="#67717e"/><rect x="298" y="319" width="37" height="6" fill="#75808a"/>
+<path d="M293 211H329L339 234H283Z" fill="#e2b960"/><path d="M283 234H339V238H283Z" fill="#f8d683"/>
+<!-- keyboard and mug -->
+<rect x="371" y="329" width="101" height="8" fill="#b2bdbe"/><path d="M380 332H461" stroke="#687b80" stroke-width="2" stroke-dasharray="5 3"/>
+<rect x="638" y="302" width="19" height="23" fill="#e3d8b8"/><path d="M657 307H665V319H657" fill="none" stroke="#e3d8b8" stroke-width="4"/>
+<!-- wall shelf -->
+<rect x="706" y="169" width="213" height="9" fill="#a1724d"/><rect x="706" y="178" width="213" height="5" fill="#634531"/>
+<g><rect x="721" y="126" width="25" height="43" fill="#477eb5"/><rect x="725" y="132" width="17" height="4" fill="#8ac9ff"/><rect x="751" y="139" width="22" height="30" fill="#da9454"/><rect x="755" y="144" width="14" height="3" fill="#ffce85"/><rect x="778" y="119" width="25" height="50" fill="#4eaa8e"/><rect x="782" y="126" width="17" height="4" fill="#a0f1c8"/></g>
+<!-- oscilloscope -->
+<rect x="828" y="118" width="79" height="51" fill="#526074"/><rect x="834" y="124" width="53" height="36" fill="#0e2429"/><path d="M837 143H844L849 129L856 154L863 135L870 146H884" fill="none" stroke="#76efa2" stroke-width="2"/><rect x="892" y="129" width="8" height="8" fill="#b5c2c7"/><rect x="892" y="145" width="8" height="8" fill="#b5c2c7"/>
+<!-- plant -->
+<rect x="85" y="370" width="51" height="36" fill="#aa664a"/><rect x="79" y="363" width="63" height="10" fill="#c07f56"/>
+<path d="M109 363V310M109 332H82V323H109M109 346H141V337H109M109 318H132V309H109" fill="none" stroke="#56a66c" stroke-width="10"/>
+<!-- mobile robot -->
+<rect x="173" y="366" width="80" height="30" fill="#627c8d"/><rect x="179" y="360" width="68" height="11" fill="#a8bec8"/><rect x="190" y="349" width="44" height="11" fill="#718d9e"/><rect x="206" y="343" width="12" height="8" fill="#efbd64"/>
+<rect x="180" y="391" width="19" height="14" fill="#080f17"/><rect x="228" y="391" width="19" height="14" fill="#080f17"/><rect x="186" y="371" width="7" height="5" fill="#69e8ad"/><rect x="233" y="371" width="7" height="5" fill="#69e8ad"/>
+<!-- workbench and arm -->
+<rect x="720" y="344" width="205" height="12" fill="#a1724d"/><rect x="731" y="356" width="10" height="50" fill="#704f3c"/><rect x="904" y="356" width="10" height="50" fill="#704f3c"/>
+<rect x="756" y="330" width="69" height="14" fill="#5a7086"/><rect x="770" y="313" width="42" height="17" fill="#8aa2b3"/>
+<path d="M791 315L773 264L822 229" fill="none" stroke="#122030" stroke-width="26" stroke-linejoin="bevel"/><path d="M791 315L773 264L822 229" fill="none" stroke="#e4a75d" stroke-width="17" stroke-linejoin="bevel"/>
+<g fill="#657e91"><rect x="764" y="255" width="18" height="18"/><rect x="814" y="221" width="17" height="17"/><rect x="782" y="306" width="18" height="18"/></g>
+<g transform="translate(822 229)"><g><animateTransform attributeName="transform" type="rotate" values="0;12;0;-10;0" dur="5s" repeatCount="indefinite"/><path d="M0 0L45 28" stroke="#142133" stroke-width="23"/><path d="M0 0L45 28" stroke="#e4a75d" stroke-width="15"/><rect x="37" y="20" width="16" height="16" fill="#708a9f"/><path d="M44 30V46H34V57M44 46H55V57" fill="none" stroke="#b4c6ce" stroke-width="5"/></g></g>
+<rect x="850" y="328" width="37" height="16" fill="#58a78c"/>
+<!-- chair -->
+<rect x="488" y="351" width="79" height="13" fill="#394b61"/><rect x="554" y="316" width="13" height="45" fill="#394b61"/><rect x="521" y="364" width="12" height="36" fill="#394b61"/><rect x="500" y="397" width="55" height="8" fill="#394b61"/>
+</g>
+<!-- typography and terminal -->
+<g font-family="monospace" fill="#d9e4ed">
+<rect width="960" height="38" fill="#101821"/><circle cx="21" cy="19" r="5" fill="#f17470"/><circle cx="39" cy="19" r="5" fill="#eac169"/><circle cx="57" cy="19" r="5" fill="#68cb93"/>
+<text x="80" y="24" font-size="13" fill="#a9bacd">moumenbt / robotics-lab</text><text x="939" y="24" font-size="12" text-anchor="end" fill="#75dfa9">● SYSTEM ONLINE</text>
+<text x="480" y="91" font-size="18" font-weight="bold" text-anchor="middle" fill="#293342">ABDELMOUMENE BOUTABET</text><text x="480" y="109" text-anchor="middle" font-size="11" fill="#645643">CONTROL  /  ROBOTICS  /  AI</text>
+<g clip-path="url(#screen)" font-size="10.5"><text x="355" y="208" fill="#75dfa9">&gt; GITHUB // RECENT ACTIVITY</text>
+<text x="355" y="224" fill="#8de6b2">Autonomous navigation research</text><text x="355" y="238" fill="#a7c7c5">Control systems &amp; estimation</text><text x="355" y="252" fill="#a7c7c5">Robotics simulation workspace</text><text x="355" y="266" fill="#a7c7c5">Python / MATLAB / ROS 2</text><text x="355" y="280" fill="#a7c7c5">Awaiting first GitHub sync...</text>
+<rect x="347" y="195" width="267" height="3" fill="#74dfa3" opacity=".10"><animate attributeName="y" values="195;299" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="355" y="292" width="6" height="3" fill="#75dfa9"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect></g>
+<text x="716" y="102" font-size="10" letter-spacing="1.5" fill="#80d6ad">RESEARCH STACK</text><text x="735" y="204" font-size="10" fill="#a9bacd">4-DOF MANIPULATOR</text>
+<text x="24" y="445" font-size="13" fill="#91e2b3">&gt; building autonomous systems_</text><text x="936" y="445" font-size="11" text-anchor="end" fill="#a9bacd">PIXEL ROBOTICS STUDIO • 01</text>
+</g></g></svg>
